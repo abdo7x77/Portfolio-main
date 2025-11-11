@@ -15,12 +15,12 @@ export default function manifest(): MetadataRoute.Manifest {
     categories: ['portfolio', 'developer', 'technology'],
     icons: [
       {
-        src: '/walid1.png',
+        src: '/abdo1.png',
         sizes: '192x192',
         type: 'image/png',
       },
       {
-        src: '/walid1.png',
+        src: '/abdo1.png',
         sizes: '512x512',
         type: 'image/png',
         
@@ -28,7 +28,7 @@ export default function manifest(): MetadataRoute.Manifest {
     ],
     screenshots: [
       {
-        src: '/walid1.png',
+        src: '/abdo1.png',
         sizes: '1280x720',
         type: 'image/png',
         form_factor: 'wide',

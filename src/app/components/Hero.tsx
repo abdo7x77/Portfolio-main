@@ -7,14 +7,12 @@ import { BsWhatsapp } from "react-icons/bs";
 
 export function Hero() {
   const handleDownloadCV = () => {
-    // Create a link to download CV
-    const link = document.createElement("a");
-    link.href = "/cv.pdf"; // You'll need to add your CV file to the public folder
-    link.download = "Walid_CV.pdf";
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
-  };
+  window.open(
+    "https://drive.google.com/file/d/1CUjR4rqupr1qvVrkSTG6tBKUSKIc_Xry/view?usp=sharing",
+    "_blank"
+  );
+};
+
 
   return (
     <section id="home" className="md:min-h-screen min-h-[90vh] flex items-center justify-center px-4 sm:px-6 lg:px-8 pt-20 pb-12 sm:pt-24 sm:pb-16 lg:py-20 overflow-hidden">
@@ -58,7 +56,7 @@ export function Hero() {
             <motion.a
   whileHover={{ scale: 1.08 }}
   whileTap={{ scale: 0.95 }}
-  href="https://wa.me/201008421723"
+  href="https://wa.me/201027523303"
   target="_blank"
   rel="noopener noreferrer"
   className="px-6 sm:px-8 py-2.5 sm:py-3 
@@ -81,7 +79,7 @@ export function Hero() {
              transition-colors flex items-center justify-center gap-2"
 >
   <Download className="w-3 h-3 sm:w-4 sm:h-4" />
-  Download CV
+View CV
 </motion.button>
             </motion.div>
 
@@ -166,7 +164,7 @@ export function Hero() {
       
       <div className="absolute inset-0 flex items-center justify-center z-10">
         <Image
-          src="/abdo1.png"
+          src="/abdo13.png"
           alt="Abdelrhman Ismail - Professional Frontend Developer specializing in React, Next.js, and TypeScript"
           width={400}
           height={400}

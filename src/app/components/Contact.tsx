@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { useState, useEffect } from "react";
+import { useState,  } from "react";
 import { Mail, Phone, MapPin, Github, Linkedin, Send, CheckCircle, AlertCircle } from "lucide-react";
 import emailjs from '@emailjs/browser';
 import { EMAILJS_CONFIG } from '@/lib/emailjs-config';
@@ -112,7 +112,7 @@ export function Contact() {
       console.log('✅ Send result:', result);
       
       setSubmitStatus('success');
-      setStatusMessage('✅ Message sent successfully to walidemad998@gmail.com! I will contact you soon.');
+      setStatusMessage('✅ Message sent successfully to abdelrhmancodee@gmail.com! I will contact you soon.');
       console.log('✅ Email sent successfully!');
       
       // Reset form
