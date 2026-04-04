@@ -3,7 +3,6 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import GoogleAnalytics from "./components/GoogleAnalytics";
 
-
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -53,10 +52,10 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/public/abdo13.png",
+        url: "https://portfolio-main-rho-three.vercel.app/abdo13.png", // تم التعديل هنا
         width: 1200,
         height: 630,
-        alt: "Abdelrhman Ismail - Frontend Developer",
+        alt: "Abdelrhman Ismail - Frontend Developer Logo",
       },
     ],
   },
@@ -64,7 +63,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Abdelrhman Ismail - Frontend Developer Portfolio",
     description: "Professional Frontend Developer specializing in React, Next.js, TypeScript, and modern web technologies.",
-    images: ["/public/abdo13.png"],
+    images: ["https://portfolio-main-rho-three.vercel.app/abdo13.png"], // تم التعديل هنا
     creator: "@abdelrhmancodee",
   },
   robots: {
@@ -102,30 +101,30 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   const structuredData = {
-"@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Abdelrhman Ismail",
-  "jobTitle": "Front-End Developer (React.js | Next.js)",
-  "description": "Front-End Developer specializing in React.js, Next.js, TypeScript, performance optimization, and SEO. Known for strong problem-solving skills and creating responsive web applications.",
-  "url": "https://abdo7x77.github.io/my-Personal-Portfolio--main",
-  "image": "https://portfolio-main-rho-three.vercel.app/public/abdo13.png",
-  "sameAs": [
-    "https://github.com/abdo7x77",
-    "https://www.linkedin.com/in/abdelrhman-ismail-42aa1525a",
-    "https://wa.me/201027523303"
-  ],
-  "email": "abdelrhmancodee@gmail.com",
-  "telephone": "+201027523303",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "El Giza",
-    "addressCountry": "EG"
-  },
-  "knowsAbout": [
-    "React",
-    "Next.js",
-    "TypeScript",
-    "JavaScript",
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Abdelrhman Ismail",
+    "jobTitle": "Front-End Developer (React.js | Next.js)",
+    "description": "Front-End Developer specializing in React.js, Next.js, TypeScript, performance optimization, and SEO. Known for strong problem-solving skills and creating responsive web applications.",
+    "url": "https://abdo7x77.github.io/my-Personal-Portfolio--main",
+    "image": "https://portfolio-main-rho-three.vercel.app/abdo13.png", // تم التعديل هنا
+    "sameAs": [
+      "https://github.com/abdo7x77",
+      "https://www.linkedin.com/in/abdelrhman-ismail-42aa1525a",
+      "https://wa.me/201027523303"
+    ],
+    "email": "abdelrhmancodee@gmail.com",
+    "telephone": "+201027523303",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "El Giza",
+      "addressCountry": "EG"
+    },
+    "knowsAbout": [
+      "React",
+      "Next.js",
+      "TypeScript",
+      "JavaScript",
       "HTML5",
       "CSS3",
       "TailwindCSS",
