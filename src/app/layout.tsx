@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/public/abdo13.png.png",
+        url: "/public/abdo13.png",
         width: 1200,
         height: 630,
         alt: "Abdelrhman Ismail - Frontend Developer",
@@ -64,7 +64,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Abdelrhman Ismail - Frontend Developer Portfolio",
     description: "Professional Frontend Developer specializing in React, Next.js, TypeScript, and modern web technologies.",
-    images: ["/public/abdo13.png.png"],
+    images: ["/public/abdo13.png"],
     creator: "@abdelrhmancodee",
   },
   robots: {
@@ -108,7 +108,7 @@ export default function RootLayout({
   "jobTitle": "Front-End Developer (React.js | Next.js)",
   "description": "Front-End Developer specializing in React.js, Next.js, TypeScript, performance optimization, and SEO. Known for strong problem-solving skills and creating responsive web applications.",
   "url": "https://abdo7x77.github.io/my-Personal-Portfolio--main",
-  "image": "https://abdo7x77.github.io/my-Personal-Portfolio--main/abdelrhman-profile-image.png",
+  "image": "https://portfolio-main-rho-three.vercel.app/public/abdo13.png",
   "sameAs": [
     "https://github.com/abdo7x77",
     "https://www.linkedin.com/in/abdelrhman-ismail-42aa1525a",
