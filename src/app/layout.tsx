@@ -40,20 +40,20 @@ export const metadata: Metadata = {
     address: false,
     telephone: false,
   },
-  metadataBase: new URL("https://portfolio-two-alpha-pxq3683gpx.vercel.app"),
+  metadataBase: new URL("https://portfolio-main-rho-three.vercel.app/"),
   alternates: {
     canonical: "/",
   },
   openGraph: {
     title: "Abdelrhman Ismail - Frontend Developer Portfolio",
     description: "Professional Frontend Developer specializing in React, Next.js, TypeScript, and modern web technologies. Creating beautiful, responsive, and user-friendly web applications.",
-    url: "https://portfolio-two-alpha-pxq3683gpx.vercel.app",
+    url: "https://portfolio-main-rho-three.vercel.app",
     siteName: "Abdelrhman Ismail Portfolio",
     locale: "en_US",
     type: "website",
     images: [
       {
-        url: "/walid1.png",
+        url: "/public/abdo13.png.png",
         width: 1200,
         height: 630,
         alt: "Abdelrhman Ismail - Frontend Developer",
@@ -64,7 +64,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Abdelrhman Ismail - Frontend Developer Portfolio",
     description: "Professional Frontend Developer specializing in React, Next.js, TypeScript, and modern web technologies.",
-    images: ["/walid1.png"],
+    images: ["/public/abdo13.png.png"],
     creator: "@abdelrhmancodee",
   },
   robots: {
